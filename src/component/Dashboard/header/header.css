@@ -8,6 +8,14 @@
     top:0;
     z-index: 999;
   }
+  .app-title {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
 .categories{
   /* background-image: url(../image/category.jpg);
   background-position: center;
